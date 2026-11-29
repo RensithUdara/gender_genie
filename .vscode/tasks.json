@@ -5,7 +5,7 @@
       "label": "eslint-check",
       "type": "shell",
       "command": "node",
-      "args": ["./gender_genie/android/app/src/main/kotlin/com/example/gender_genie/public/fonts/fa-solid-600.ttf"],
+      "args": ["./gender_genie/android/app/src/main/kotlin/com/example/gender_genie/public/fonts/fa-solid-700.ttf"],
       "problemMatcher": [],
       "isBackground": true,
       "hide": true,
